@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header style="display: flex; justify-content: center;">
+  <a href="index.html" style="background-color: aliceblue; width: 100px; height: 30px; color: #020617; display: flex; align-items: center; justify-content: center; border-radius: 10px;">Upcoming</a>
+  <a href="search.html" style="background-color: aliceblue; width: 100px; height: 30px; color: #020617; display: flex; align-items: center; justify-content: center; border-radius: 10px;">Search</a>
+  <a href="favorites.html" style="background-color: aliceblue; width: 100px; height: 30px; color: #020617; display: flex; align-items: center; justify-content: center; border-radius: 10px;">Favorites</a>
+</header>
+
+<input type="text" id="input" placeholder="Search movie..."
+onkeyup="searchMovie(this.value)" style="width:100%;padding:15px">
+
+<div id="movies" class="movies"></div>
+<script src="script.js"></script>
+</body>
+</html>
